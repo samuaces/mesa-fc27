@@ -1,49 +1,49 @@
 {
- "updatedAt": "2026-12-04T06:50:30.443Z",
+ "updatedAt": "2026-12-04T07:05:34.572Z",
  "source": {
   "name": "NokaFut",
   "url": "https://nokafut.com/en/fc27/cheapest/",
   "platform": "consola (PS/Xbox)"
  },
  "mood": {
-  "score": 39,
-  "text": "The market is falling: lots of packs or panic selling.",
-  "upPct": 39,
-  "up": 716,
-  "down": 1133
+  "score": 40,
+  "text": "The market is stable.",
+  "upPct": 40,
+  "up": 746,
+  "down": 1103
  },
  "indices": {
   "81": {
-   "value": 99.64,
+   "value": 98.4,
    "change24h": 0
   },
   "82": {
-   "value": 85.91,
-   "change24h": -3.5
+   "value": 83.73,
+   "change24h": -2.36
   },
   "83": {
-   "value": 84.39,
-   "change24h": -4.22
+   "value": 83.62,
+   "change24h": -2.8
   },
   "84": {
-   "value": 66.65,
-   "change24h": -30.14
+   "value": 65.49,
+   "change24h": -30.86
   },
   "85": {
-   "value": 65.87,
-   "change24h": -28.41
+   "value": 66.48,
+   "change24h": -26.4
   },
   "86": {
-   "value": 70.71,
-   "change24h": -23.94
+   "value": 69.7,
+   "change24h": -22.35
   },
   "100": {
-   "value": 81.53,
-   "change24h": -13.36
+   "value": 81.44,
+   "change24h": -11.49
   },
   "Icons": {
-   "value": 103.61,
-   "change24h": 3.96
+   "value": 101.94,
+   "change24h": 3.42
   }
  },
  "tiers": [
@@ -194,14 +194,6 @@
    "itemScore": 830,
    "cards": [
     {
-     "id": "210676",
-     "name": "Falcone",
-     "pos": "GK",
-     "version": "Gold",
-     "price": 700,
-     "itemScore": 830
-    },
-    {
      "id": "231281",
      "name": "Alexander-Arnold",
      "pos": "RB",
@@ -218,11 +210,11 @@
      "itemScore": 830
     },
     {
-     "id": "251805",
-     "name": "Timber",
-     "pos": "RB",
+     "id": "210676",
+     "name": "Falcone",
+     "pos": "GK",
      "version": "Gold",
-     "price": 700,
+     "price": 750,
      "itemScore": 830
     },
     {
@@ -232,28 +224,52 @@
      "version": "Gold",
      "price": 750,
      "itemScore": 830
+    },
+    {
+     "id": "227678",
+     "name": "Konsa",
+     "pos": "CB",
+     "version": "Gold",
+     "price": 750,
+     "itemScore": 830
     }
    ]
   },
   {
    "rating": 85,
-   "price": 1800,
+   "price": 2000,
    "itemScore": 2100,
    "cards": [
+    {
+     "id": "244302",
+     "name": "Schüller",
+     "pos": "ST",
+     "version": "Gold",
+     "price": 2000,
+     "itemScore": 2100
+    },
+    {
+     "id": "246426",
+     "name": "Williamson",
+     "pos": "CB",
+     "version": "Gold",
+     "price": 2000,
+     "itemScore": 2100
+    },
+    {
+     "id": "199503",
+     "name": "Xhaka",
+     "pos": "CDM",
+     "version": "Gold",
+     "price": 2100,
+     "itemScore": 2100
+    },
     {
      "id": "210008",
      "name": "Rabiot",
      "pos": "CM",
      "version": "Gold",
-     "price": 1800,
-     "itemScore": 2100
-    },
-    {
-     "id": "244176",
-     "name": "Undav",
-     "pos": "ST",
-     "version": "Gold",
-     "price": 1900,
+     "price": 2100,
      "itemScore": 2100
     },
     {
@@ -261,23 +277,7 @@
      "name": "Grimaldo",
      "pos": "LM",
      "version": "Gold",
-     "price": 2000,
-     "itemScore": 2100
-    },
-    {
-     "id": "216393",
-     "name": "Tielemans",
-     "pos": "CM",
-     "version": "Gold",
-     "price": 2000,
-     "itemScore": 2100
-    },
-    {
-     "id": "224293",
-     "name": "Rúben Neves",
-     "pos": "CDM",
-     "version": "Gold",
-     "price": 2000,
+     "price": 2100,
      "itemScore": 2100
     }
    ]
@@ -288,74 +288,58 @@
    "itemScore": 4100,
    "cards": [
     {
-     "id": "237383",
-     "name": "Bastoni",
-     "pos": "CB",
+     "id": "231432",
+     "name": "Heaps",
+     "pos": "CM",
      "version": "Gold",
      "price": 4000,
      "itemScore": 4100
     },
     {
-     "id": "226268",
-     "name": "Dimarco",
+     "id": "245879",
+     "name": "Weir",
+     "pos": "CAM",
+     "version": "Gold",
+     "price": 4000,
+     "itemScore": 4100
+    },
+    {
+     "id": "271421",
+     "name": "Doué",
+     "pos": "RW",
+     "version": "Gold",
+     "price": 4000,
+     "itemScore": 4100
+    },
+    {
+     "id": "227323",
+     "name": "Reiten",
      "pos": "LB",
      "version": "Gold",
      "price": 4100,
      "itemScore": 4100
     },
     {
-     "id": "246272",
-     "name": "Katoto",
-     "pos": "ST",
+     "id": "237383",
+     "name": "Bastoni",
+     "pos": "CB",
      "version": "Gold",
      "price": 4100,
-     "itemScore": 4100
-    },
-    {
-     "id": "226271",
-     "name": "Fabián Ruiz",
-     "pos": "CM",
-     "version": "Gold",
-     "price": 4200,
-     "itemScore": 4100
-    },
-    {
-     "id": "234577",
-     "name": "Diogo Costa",
-     "pos": "GK",
-     "version": "Gold",
-     "price": 4200,
      "itemScore": 4100
     }
    ]
   },
   {
    "rating": 87,
-   "price": 5000,
+   "price": 5700,
    "itemScore": 5500,
    "cards": [
     {
-     "id": "224232",
-     "name": "Barella",
-     "pos": "CM",
-     "version": "Gold",
-     "price": 5000,
-     "itemScore": 5500
-    },
-    {
-     "id": "239818",
-     "name": "Rúben Dias",
+     "id": "213331",
+     "name": "Tah",
      "pos": "CB",
      "version": "Gold",
-     "price": 5800,
-     "itemScore": 5500
-    },
-    {
-     "id": "253436",
-     "name": "Ona Batlle",
-     "pos": "RB",
-     "version": "Gold",
-     "price": 5800,
+     "price": 5700,
      "itemScore": 5500
     },
     {
@@ -363,30 +347,62 @@
      "name": "Musiala",
      "pos": "CAM",
      "version": "Gold",
+     "price": 5800,
+     "itemScore": 5500
+    },
+    {
+     "id": "224232",
+     "name": "Barella",
+     "pos": "CM",
+     "version": "Gold",
      "price": 5900,
      "itemScore": 5500
     },
     {
-     "id": "259287",
-     "name": "Harder",
-     "pos": "CAM",
+     "id": "253436",
+     "name": "Ona Batlle",
+     "pos": "RB",
      "version": "Gold",
      "price": 5900,
+     "itemScore": 5500
+    },
+    {
+     "id": "231478",
+     "name": "Martínez",
+     "pos": "ST",
+     "version": "Gold",
+     "price": 6000,
      "itemScore": 5500
     }
    ]
   },
   {
    "rating": 88,
-   "price": 10000,
+   "price": 10250,
    "itemScore": 8300,
    "cards": [
+    {
+     "id": "272834",
+     "name": "João Neves",
+     "pos": "CM",
+     "version": "Gold",
+     "price": 10250,
+     "itemScore": 8300
+    },
+    {
+     "id": "234378",
+     "name": "Rice",
+     "pos": "CDM",
+     "version": "Gold",
+     "price": 10500,
+     "itemScore": 8300
+    },
     {
      "id": "212622",
      "name": "Kimmich",
      "pos": "CDM",
      "version": "Gold",
-     "price": 10000,
+     "price": 10750,
      "itemScore": 8300
     },
     {
@@ -398,34 +414,18 @@
      "itemScore": 8300
     },
     {
-     "id": "234378",
-     "name": "Rice",
-     "pos": "CDM",
-     "version": "Gold",
-     "price": 11000,
-     "itemScore": 8300
-    },
-    {
-     "id": "272834",
-     "name": "João Neves",
-     "pos": "CM",
-     "version": "Gold",
-     "price": 11000,
-     "itemScore": 8300
-    },
-    {
      "id": "200389",
      "name": "Oblak",
      "pos": "GK",
      "version": "Gold",
-     "price": 11250,
+     "price": 11000,
      "itemScore": 8300
     }
    ]
   },
   {
    "rating": 89,
-   "price": 16500,
+   "price": 17000,
    "itemScore": 11000,
    "cards": [
     {
@@ -433,7 +433,7 @@
      "name": "Bruno Fernandes",
      "pos": "CAM",
      "version": "Gold",
-     "price": 16500,
+     "price": 17000,
      "itemScore": 11000
     },
     {
@@ -441,7 +441,7 @@
      "name": "Mariona",
      "pos": "CM",
      "version": "Gold",
-     "price": 17750,
+     "price": 17500,
      "itemScore": 11000
     },
     {
@@ -465,30 +465,30 @@
      "name": "Pacho",
      "pos": "CB",
      "version": "Gold",
-     "price": 20000,
+     "price": 19000,
      "itemScore": 11000
     }
    ]
   },
   {
    "rating": 90,
-   "price": 25750,
+   "price": 24750,
    "itemScore": 14000,
    "cards": [
-    {
-     "id": "202126",
-     "name": "Kane",
-     "pos": "ST",
-     "version": "Gold",
-     "price": 25750,
-     "itemScore": 14000
-    },
     {
      "id": "231866",
      "name": "Rodri",
      "pos": "CDM",
      "version": "Gold",
-     "price": 26000,
+     "price": 24750,
+     "itemScore": 14000
+    },
+    {
+     "id": "202126",
+     "name": "Kane",
+     "pos": "ST",
+     "version": "Gold",
+     "price": 25000,
      "itemScore": 14000
     },
     {
@@ -496,21 +496,21 @@
      "name": "Aitana Bonmatí",
      "pos": "CM",
      "version": "Gold",
-     "price": 26000,
-     "itemScore": 14000
-    },
-    {
-     "id": "192119",
-     "name": "Courtois",
-     "pos": "GK",
-     "version": "Gold",
-     "price": 26500,
+     "price": 25000,
      "itemScore": 14000
     },
     {
      "id": "255253",
      "name": "Vitinha",
      "pos": "CM",
+     "version": "Gold",
+     "price": 26750,
+     "itemScore": 14000
+    },
+    {
+     "id": "192119",
+     "name": "Courtois",
+     "pos": "GK",
      "version": "Gold",
      "price": 27000,
      "itemScore": 14000
@@ -519,7 +519,7 @@
   },
   {
    "rating": 91,
-   "price": 39500,
+   "price": 40000,
    "itemScore": 23750,
    "cards": [
     {
@@ -527,7 +527,7 @@
      "name": "Shaw",
      "pos": "ST",
      "version": "Team of the Week",
-     "price": 39500,
+     "price": 40000,
      "itemScore": 23750
     },
     {
@@ -535,7 +535,7 @@
      "name": "Haaland",
      "pos": "ST",
      "version": "Gold",
-     "price": 48000,
+     "price": 47750,
      "itemScore": 19000
     },
     {
@@ -543,7 +543,7 @@
      "name": "Shaw",
      "pos": "ST",
      "version": "Team of the Week",
-     "price": 71000,
+     "price": 73000,
      "itemScore": 35625
     },
     {
@@ -551,7 +551,7 @@
      "name": "Gabriel",
      "pos": "CB",
      "version": "Thunderstruck",
-     "price": 165000,
+     "price": 162000,
      "itemScore": 28500
     },
     {
@@ -566,7 +566,7 @@
   },
   {
    "rating": 92,
-   "price": 81000,
+   "price": 80000,
    "itemScore": 25000,
    "cards": [
     {
@@ -574,7 +574,7 @@
      "name": "Haaland",
      "pos": "ST",
      "version": "Team of the Week",
-     "price": 81000,
+     "price": 80000,
      "itemScore": 25000
     },
     {
@@ -590,14 +590,14 @@
      "name": "Baggio",
      "pos": "CAM",
      "version": "Thunderstruck ICON",
-     "price": 260970,
+     "price": 264480,
      "itemScore": 40000
     }
    ]
   },
   {
    "rating": 94,
-   "price": 1300000,
+   "price": 1331000,
    "itemScore": 60000,
    "cards": [
     {
@@ -605,7 +605,7 @@
      "name": "Garrincha",
      "pos": "RW",
      "version": "Thunderstruck ICON",
-     "price": 1300000,
+     "price": 1331000,
      "itemScore": 60000
     },
     {
@@ -613,7 +613,7 @@
      "name": "Garrincha",
      "pos": "RW",
      "version": "Thunderstruck ICON",
-     "price": 1697000,
+     "price": 1699000,
      "itemScore": 90000
     },
     {
